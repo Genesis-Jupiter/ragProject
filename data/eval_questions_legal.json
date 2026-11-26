@@ -1,0 +1,1674 @@
+[
+ {
+  "id": "L001",
+  "type": "single",
+  "question": "What does 'magic remedy' include under the Drugs and Magic Remedies Act, 1954?",
+  "reference": "A talisman, mantra, kavacha and any other charm alleged to possess miraculous powers for diagnosis, cure or prevention of disease.",
+  "keywords": [
+   "talisman",
+   "mantra",
+   "kavacha"
+  ],
+  "evidence": [
+   {
+    "file": "Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954.pdf",
+    "quote": "includes a talisman, mantra, kavacha"
+   }
+  ]
+ },
+ {
+  "id": "L002",
+  "type": "single",
+  "question": "What is the punishment for a first conviction under the Drugs and Magic Remedies Act?",
+  "reference": "Imprisonment up to six months, or fine, or both.",
+  "keywords": [
+   "six months|6 months"
+  ],
+  "evidence": [
+   {
+    "file": "Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954.pdf",
+    "quote": "imprisonment which may extend to six months"
+   }
+  ]
+ },
+ {
+  "id": "L003",
+  "type": "single",
+  "question": "What is the punishment for a subsequent conviction under the Drugs and Magic Remedies Act?",
+  "reference": "Imprisonment up to one year, or fine, or both.",
+  "keywords": [
+   "one year|1 year"
+  ],
+  "evidence": [
+   {
+    "file": "Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954.pdf",
+    "quote": "conviction, with imprisonment which may extend to one year"
+   }
+  ]
+ },
+ {
+  "id": "L004",
+  "type": "single",
+  "question": "For which purposes does section 3 of the Drugs and Magic Remedies Act prohibit drug advertisements?",
+  "reference": "Procuring miscarriage or preventing conception, improving capacity for sexual pleasure, correcting menstrual disorders, and treating diseases in the Schedule or rules.",
+  "keywords": [
+   "miscarriage",
+   "sexual pleasure",
+   "menstrual"
+  ],
+  "evidence": [
+   {
+    "file": "Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954.pdf",
+    "quote": "the procurement of miscarriage in women or prevention of conception"
+   }
+  ]
+ },
+ {
+  "id": "L005",
+  "type": "single",
+  "question": "When is a drug advertisement misleading under section 4 of the Drugs and Magic Remedies Act?",
+  "reference": "When it gives a false impression of the drug's true character, makes a false claim, or is otherwise false or misleading in a material particular.",
+  "keywords": [
+   "false impression|false claim"
+  ],
+  "evidence": [
+   {
+    "file": "Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954.pdf",
+    "quote": "gives a false impression regarding the true character of the drug"
+   }
+  ]
+ },
+ {
+  "id": "L006",
+  "type": "single",
+  "question": "Are offences under the Drugs and Magic Remedies Act cognizable?",
+  "reference": "Yes, section 9A makes them cognizable.",
+  "keywords": [
+   "cognizable"
+  ],
+  "evidence": [
+   {
+    "file": "Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954.pdf",
+    "quote": "an offence punishable under this Act shall be cognizable"
+   }
+  ]
+ },
+ {
+  "id": "L007",
+  "type": "single",
+  "question": "Who may enter, search and seize under section 8 of the Drugs and Magic Remedies Act?",
+  "reference": "A Gazetted Officer authorised by the State Government.",
+  "keywords": [
+   "gazetted officer"
+  ],
+  "evidence": [
+   {
+    "file": "Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954.pdf",
+    "quote": "Gazetted Officer authorised by the State Government"
+   }
+  ]
+ },
+ {
+  "id": "L008",
+  "type": "single",
+  "question": "Does the Drugs and Magic Remedies Act apply to a signboard displayed by a registered medical practitioner?",
+  "reference": "No, section 14 saves such signboards indicating that treatment is undertaken on the premises.",
+  "keywords": [
+   "signboard"
+  ],
+  "evidence": [
+   {
+    "file": "Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954.pdf",
+    "quote": "any signboard or notice displayed by a registered medical practitioner"
+   }
+  ]
+ },
+ {
+  "id": "L009",
+  "type": "single",
+  "question": "How does the Drugs and Magic Remedies Act define 'advertisement'?",
+  "reference": "Any notice, circular, label, wrapper or other document, and any announcement made orally or by light, sound or smoke.",
+  "keywords": [
+   "notice|circular|label",
+   "orally|smoke"
+  ],
+  "evidence": [
+   {
+    "file": "Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954.pdf",
+    "quote": "producing or transmitting light, sound or smoke"
+   }
+  ]
+ },
+ {
+  "id": "L010",
+  "type": "single",
+  "question": "What can a court do with the offending documents after a conviction under the Drugs and Magic Remedies Act?",
+  "reference": "Direct that the document, article or thing be forfeited to the Government (section 10A).",
+  "keywords": [
+   "forfeit"
+  ],
+  "evidence": [
+   {
+    "file": "Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954.pdf",
+    "quote": "shall be forfeited to the Government"
+   }
+  ]
+ },
+ {
+  "id": "L011",
+  "type": "single",
+  "question": "Name some diseases listed in the Schedule to the Drugs and Magic Remedies Act.",
+  "reference": "For example appendicitis, cancer, cataract, diabetes, leprosy, leucoderma, obesity, paralysis.",
+  "keywords": [
+   "cancer|diabetes|leprosy|cataract|leucoderma|obesity|appendicitis"
+  ],
+  "evidence": [
+   {
+    "file": "Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954.pdf",
+    "quote": "Leucoderma"
+   }
+  ]
+ },
+ {
+  "id": "L044",
+  "type": "single",
+  "question": "What is 'Ayurveda Aahara' under the FSSAI regulations of 2022?",
+  "reference": "Food prepared per recipes, ingredients or processes in the authoritative Ayurveda books listed in Schedule A.",
+  "keywords": [
+   "authoritative books|schedule a"
+  ],
+  "evidence": [
+   {
+    "file": "FSSAI Ayurveda Aahara Regulations, 2022.pdf",
+    "quote": "described in the authoritative books of Ayurveda listed under"
+   }
+  ]
+ },
+ {
+  "id": "L045",
+  "type": "single",
+  "question": "Do Ayurvedic drugs count as Ayurveda Aahara?",
+  "reference": "No, Ayurvedic drugs and proprietary Ayurvedic medicines are excluded.",
+  "keywords": [
+   "drug|medicine"
+  ],
+  "evidence": [
+   {
+    "file": "FSSAI Ayurveda Aahara Regulations, 2022.pdf",
+    "quote": "does not include Ayurvedic drugs or proprietary Ayurvedic medicines"
+   }
+  ]
+ },
+ {
+  "id": "L046",
+  "type": "single",
+  "question": "Can Ayurveda Aahara be made for infants?",
+  "reference": "No, it cannot be manufactured or sold for infants up to twenty-four months of age.",
+  "keywords": [
+   "twenty-four months|24 months"
+  ],
+  "evidence": [
+   {
+    "file": "FSSAI Ayurveda Aahara Regulations, 2022.pdf",
+    "quote": "infants up to the age of twenty-four months"
+   }
+  ]
+ },
+ {
+  "id": "L047",
+  "type": "single",
+  "question": "Can vitamins and minerals be added to Ayurveda Aahara?",
+  "reference": "No, vitamins, minerals and amino acids may not be added; naturally present ones are allowed.",
+  "keywords": [
+   "vitamin",
+   "mineral"
+  ],
+  "evidence": [
+   {
+    "file": "FSSAI Ayurveda Aahara Regulations, 2022.pdf",
+    "quote": "No person shall add vitamins, minerals and amino acids"
+   }
+  ]
+ },
+ {
+  "id": "L048",
+  "type": "single",
+  "question": "Can Ayurveda Aahara labels claim to cure disease?",
+  "reference": "No, labelling, presentation and advertisement may not claim it prevents, treats or cures a human disease.",
+  "keywords": [
+   "prevent|treat|cur"
+  ],
+  "evidence": [
+   {
+    "file": "FSSAI Ayurveda Aahara Regulations, 2022.pdf",
+    "quote": "has the property of preventing, treating or curing a human disease"
+   }
+  ]
+ },
+ {
+  "id": "L049",
+  "type": "single",
+  "question": "What advisory warning must Ayurveda Aahara labels carry?",
+  "reference": "'ONLY FOR DIETARY USE'.",
+  "keywords": [
+   "dietary use"
+  ],
+  "evidence": [
+   {
+    "file": "FSSAI Ayurveda Aahara Regulations, 2022.pdf",
+    "quote": "ONLY FOR DIETARY USE"
+   }
+  ]
+ },
+ {
+  "id": "L050",
+  "type": "single",
+  "question": "Where is the Ayurveda Aahara logo specified?",
+  "reference": "Schedule E; it goes on the front of the pack near the product name.",
+  "keywords": [
+   "schedule e"
+  ],
+  "evidence": [
+   {
+    "file": "FSSAI Ayurveda Aahara Regulations, 2022.pdf",
+    "quote": "the logo as specified in the Schedule E"
+   }
+  ]
+ },
+ {
+  "id": "L051",
+  "type": "single",
+  "question": "What must every Ayurveda Aahara label specify?",
+  "reference": "The intended purpose, target consumer group and recommended duration of use, among other items.",
+  "keywords": [
+   "purpose",
+   "consumer",
+   "duration"
+  ],
+  "evidence": [
+   {
+    "file": "FSSAI Ayurveda Aahara Regulations, 2022.pdf",
+    "quote": "the intended purpose, the target consumer group, recommended duration of use"
+   }
+  ]
+ },
+ {
+  "id": "L052",
+  "type": "single",
+  "question": "Which regulation governs prior approval of Ayurveda Aahara?",
+  "reference": "The FSS (Approval for Non-Specific Food and Food Ingredients) Regulations, 2017.",
+  "keywords": [
+   "non-specific"
+  ],
+  "evidence": [
+   {
+    "file": "FSSAI Ayurveda Aahara Regulations, 2022.pdf",
+    "quote": "Approval for Non-Specific Food and Food Ingredients"
+   }
+  ]
+ },
+ {
+  "id": "L053",
+  "type": "single",
+  "question": "How does the Biological Diversity Act define biological diversity?",
+  "reference": "The variability among living organisms from all sources and the ecological complexes they are part of.",
+  "keywords": [
+   "variability"
+  ],
+  "evidence": [
+   {
+    "file": "Biological Diversity Act, 2002 (as amended).pdf",
+    "quote": "variability among living organisms from all sources"
+   }
+  ]
+ },
+ {
+  "id": "L054",
+  "type": "single",
+  "question": "Which body does each local body constitute under the Biological Diversity Act?",
+  "reference": "A Biodiversity Management Committee.",
+  "keywords": [
+   "biodiversity management committee"
+  ],
+  "evidence": [
+   {
+    "file": "Biological Diversity Act, 2002 (as amended).pdf",
+    "quote": "Every local body shall constitute a Biodiversity Management Committee"
+   }
+  ]
+ },
+ {
+  "id": "L055",
+  "type": "single",
+  "question": "For what purposes are Biodiversity Management Committees constituted?",
+  "reference": "To promote conservation, sustainable use and documentation of biological diversity.",
+  "keywords": [
+   "conservation",
+   "documentation"
+  ],
+  "evidence": [
+   {
+    "file": "Biological Diversity Act, 2002 (as amended).pdf",
+    "quote": "documentation of biological diversity"
+   }
+  ]
+ },
+ {
+  "id": "L056",
+  "type": "single",
+  "question": "What areas can State Governments notify under section 37 of the Biological Diversity Act?",
+  "reference": "Biodiversity heritage sites.",
+  "keywords": [
+   "heritage site"
+  ],
+  "evidence": [
+   {
+    "file": "Biological Diversity Act, 2002 (as amended).pdf",
+    "quote": "biodiversity heritage sites"
+   }
+  ]
+ },
+ {
+  "id": "L057",
+  "type": "single",
+  "question": "Which fund is constituted under the Biological Diversity Act?",
+  "reference": "The National Biodiversity Fund.",
+  "keywords": [
+   "fund"
+  ],
+  "evidence": [
+   {
+    "file": "Biological Diversity Act, 2002 (as amended).pdf",
+    "quote": "National Biodiversity Fund"
+   }
+  ]
+ },
+ {
+  "id": "L058",
+  "type": "single",
+  "question": "What does 'commercial utilization' mean under the Biological Diversity Act?",
+  "reference": "End uses of biological resources for commercial purposes such as drugs, industrial enzymes, food flavours, fragrances, cosmetics and similar products.",
+  "keywords": [
+   "drug|enzyme|cosmetic|fragrance"
+  ],
+  "evidence": [
+   {
+    "file": "Biological Diversity Act, 2002 (as amended).pdf",
+    "quote": "“commercial utilization” means end uses of biological resources"
+   }
+  ]
+ },
+ {
+  "id": "L059",
+  "type": "single",
+  "question": "What is 'codified traditional knowledge' under the Biological Diversity (Amendment) Act, 2023?",
+  "reference": "Knowledge derived from the authoritative books in the First Schedule to the Drugs and Cosmetics Act, 1940.",
+  "keywords": [
+   "first schedule",
+   "drugs and cosmetics"
+  ],
+  "evidence": [
+   {
+    "file": "BD (Amendment) Act, 2023_e-Gazette_of_India.pdf",
+    "quote": "the knowledge derived from authoritative books specified in the First Schedule to the Drugs and Cosmetics Act, 1940"
+   }
+  ]
+ },
+ {
+  "id": "L060",
+  "type": "single",
+  "question": "Who is exempted from prior intimation under section 7 after the 2023 amendment?",
+  "reference": "Codified TK, cultivated medicinal plants, local people and communities, growers, and vaids, hakims and registered AYUSH practitioners.",
+  "keywords": [
+   "vaid|hakim|ayush"
+  ],
+  "evidence": [
+   {
+    "file": "BD (Amendment) Act, 2023_e-Gazette_of_India.pdf",
+    "quote": "vaids, hakims and registered AYUSH practitioners"
+   }
+  ]
+ },
+ {
+  "id": "L061",
+  "type": "single",
+  "question": "What penalty does the 2023 amendment to the Biological Diversity Act set for contraventions?",
+  "reference": "Not less than one lakh rupees, extendable to fifty lakh rupees, or commensurate with the damage.",
+  "keywords": [
+   "one lakh|1 lakh",
+   "fifty lakh|50 lakh"
+  ],
+  "evidence": [
+   {
+    "file": "BD (Amendment) Act, 2023_e-Gazette_of_India.pdf",
+    "quote": "not be less than one lakh rupees, but which may extend to fifty lakh rupees"
+   }
+  ]
+ },
+ {
+  "id": "L062",
+  "type": "single",
+  "question": "Where do appeals against adjudicating officer orders go under the amended Biological Diversity Act?",
+  "reference": "To the National Green Tribunal.",
+  "keywords": [
+   "national green tribunal"
+  ],
+  "evidence": [
+   {
+    "file": "BD (Amendment) Act, 2023_e-Gazette_of_India.pdf",
+    "quote": "may prefer an appeal to the National Green Tribunal"
+   }
+  ]
+ },
+ {
+  "id": "L063",
+  "type": "single",
+  "question": "How does the Biological Diversity (Amendment) Act, 2023 define 'derivative'?",
+  "reference": "A naturally occurring biochemical compound from the genetic expression or metabolism of biological resources.",
+  "keywords": [
+   "biochemical"
+  ],
+  "evidence": [
+   {
+    "file": "BD (Amendment) Act, 2023_e-Gazette_of_India.pdf",
+    "quote": "means a naturally occurring biochemical compound"
+   }
+  ]
+ },
+ {
+  "id": "L064",
+  "type": "single",
+  "question": "What does the 2023 amendment do to section 58 of the Biological Diversity Act?",
+  "reference": "It omits section 58.",
+  "keywords": [
+   "omit"
+  ],
+  "evidence": [
+   {
+    "file": "BD (Amendment) Act, 2023_e-Gazette_of_India.pdf",
+    "quote": "Section 58 of the principal Act shall be omitted"
+   }
+  ]
+ },
+ {
+  "id": "L065",
+  "type": "single",
+  "question": "Which rule covers certificates of origin for cultivated medicinal plants in the Biological Diversity Rules, 2024?",
+  "reference": "Rule 19 sets the procedure for a certificate of origin for cultivated medicinal plants.",
+  "keywords": [
+   "certificate of origin"
+  ],
+  "evidence": [
+   {
+    "file": "Biological Diversity Rules, 2024.pdf",
+    "quote": "Procedure for obtaining a certificate of origin for cultivated medicinal"
+   }
+  ]
+ },
+ {
+  "id": "L066",
+  "type": "single",
+  "question": "Which rule of the Biological Diversity Rules, 2024 lists factors for deciding the quantum of penalty?",
+  "reference": "Rule 25.",
+  "keywords": [
+   "25|penalty"
+  ],
+  "evidence": [
+   {
+    "file": "Biological Diversity Rules, 2024.pdf",
+    "quote": "Factors to be considered while determining quantum of penalty"
+   }
+  ]
+ },
+ {
+  "id": "L067",
+  "type": "single",
+  "question": "Can the National Biodiversity Authority revoke an access approval under the 2024 Rules?",
+  "reference": "Yes, rule 17 lets the Authority revoke access or approval on its own or on a complaint.",
+  "keywords": [
+   "revok"
+  ],
+  "evidence": [
+   {
+    "file": "Biological Diversity Rules, 2024.pdf",
+    "quote": "Revocation of access or approval"
+   }
+  ]
+ },
+ {
+  "id": "L068",
+  "type": "single",
+  "question": "Which rule deals with the National Biodiversity Fund in the 2024 Rules?",
+  "reference": "Rule 21.",
+  "keywords": [
+   "21|fund"
+  ],
+  "evidence": [
+   {
+    "file": "Biological Diversity Rules, 2024.pdf",
+    "quote": "Management and utilisation of National Biodiversity Fund"
+   }
+  ]
+ },
+ {
+  "id": "L069",
+  "type": "single",
+  "question": "Which rule covers non-commercial research or research for emergencies in the 2024 Rules?",
+  "reference": "Rule 20.",
+  "keywords": [
+   "20|research"
+  ],
+  "evidence": [
+   {
+    "file": "Biological Diversity Rules, 2024.pdf",
+    "quote": "Procedure for conducting non-commercial research or research for emerge"
+   }
+  ]
+ },
+ {
+  "id": "L091",
+  "type": "single",
+  "question": "How does the Patents Act, 1970 define 'invention'?",
+  "reference": "A new product or process involving an inventive step and capable of industrial application.",
+  "keywords": [
+   "inventive step",
+   "industrial application"
+  ],
+  "evidence": [
+   {
+    "file": "patents-act-1970.pdf",
+    "quote": "a new product or process involving an inventive step and capable of industrial application"
+   }
+  ]
+ },
+ {
+  "id": "L092",
+  "type": "single",
+  "question": "What is an 'inventive step' under the Patents Act?",
+  "reference": "A feature involving technical advance or economic significance, or both, that makes the invention not obvious to a person skilled in the art.",
+  "keywords": [
+   "technical advance",
+   "economic significance",
+   "obvious"
+  ],
+  "evidence": [
+   {
+    "file": "patents-act-1970.pdf",
+    "quote": "economic significance or both"
+   }
+  ]
+ },
+ {
+  "id": "L093",
+  "type": "single",
+  "question": "What does section 3(d) of the Patents Act exclude?",
+  "reference": "A mere discovery of a new form of a known substance that does not enhance its known efficacy.",
+  "keywords": [
+   "new form",
+   "efficacy"
+  ],
+  "evidence": [
+   {
+    "file": "patents-act-1970.pdf",
+    "quote": "the enhancement of the known efficacy"
+   }
+  ]
+ },
+ {
+  "id": "L094",
+  "type": "single",
+  "question": "Are computer programs patentable in India?",
+  "reference": "No, section 3(k) excludes mathematical or business methods, computer programmes per se and algorithms.",
+  "keywords": [
+   "computer programme|computer program",
+   "per se"
+  ],
+  "evidence": [
+   {
+    "file": "patents-act-1970.pdf",
+    "quote": "a mathematical or business method or a computer programme per se or algorithms"
+   }
+  ]
+ },
+ {
+  "id": "L095",
+  "type": "single",
+  "question": "Is traditional knowledge patentable in India?",
+  "reference": "No, section 3(p) excludes inventions that are in effect traditional knowledge or aggregations of known TK properties.",
+  "keywords": [
+   "traditional knowledge"
+  ],
+  "evidence": [
+   {
+    "file": "patents-act-1970.pdf",
+    "quote": "aggregation or duplication of known properties of traditionally known component"
+   }
+  ]
+ },
+ {
+  "id": "L096",
+  "type": "single",
+  "question": "Are methods of agriculture patentable in India?",
+  "reference": "No, section 3(h) excludes methods of agriculture or horticulture.",
+  "keywords": [
+   "agriculture",
+   "horticulture"
+  ],
+  "evidence": [
+   {
+    "file": "patents-act-1970.pdf",
+    "quote": "a method of agriculture or horticulture"
+   }
+  ]
+ },
+ {
+  "id": "L097",
+  "type": "single",
+  "question": "What does section 3(e) of the Patents Act exclude?",
+  "reference": "A substance from mere admixture that only aggregates the properties of its components.",
+  "keywords": [
+   "admixture",
+   "aggregat"
+  ],
+  "evidence": [
+   {
+    "file": "patents-act-1970.pdf",
+    "quote": "mere admixture resulting only in the aggregation of the properties"
+   }
+  ]
+ },
+ {
+  "id": "L098",
+  "type": "single",
+  "question": "Which inventions are excluded under section 4 of the Patents Act?",
+  "reference": "Inventions relating to atomic energy.",
+  "keywords": [
+   "atomic energy"
+  ],
+  "evidence": [
+   {
+    "file": "patents-act-1970.pdf",
+    "quote": "No patent shall be granted in respect of an invention relating to atomic energy"
+   }
+  ]
+ },
+ {
+  "id": "L099",
+  "type": "single",
+  "question": "What is the term of a patent in India?",
+  "reference": "Twenty years from the date of filing of the application.",
+  "keywords": [
+   "twenty years|20 years"
+  ],
+  "evidence": [
+   {
+    "file": "patents-act-1970.pdf",
+    "quote": "twenty years from the date of filing of the application"
+   }
+  ]
+ },
+ {
+  "id": "L100",
+  "type": "single",
+  "question": "What must an Indian patent specification disclose when it uses biological material?",
+  "reference": "The source and geographical origin of the biological material.",
+  "keywords": [
+   "source",
+   "geographical origin"
+  ],
+  "evidence": [
+   {
+    "file": "patents-act-1970.pdf",
+    "quote": "source and geographical origin of the biological material"
+   }
+  ]
+ },
+ {
+  "id": "L101",
+  "type": "single",
+  "question": "What is the Bolar exemption in section 107A of the Patents Act?",
+  "reference": "Using a patented invention solely for uses reasonably related to developing and submitting information required by law is not infringement.",
+  "keywords": [
+   "develop",
+   "submi"
+  ],
+  "evidence": [
+   {
+    "file": "patents-act-1970.pdf",
+    "quote": "reasonably related to the development and submission of information"
+   }
+  ]
+ },
+ {
+  "id": "L102",
+  "type": "single",
+  "question": "On what grounds can a compulsory licence be sought under section 84 of the Patents Act?",
+  "reference": "Reasonable requirements of the public not satisfied, not available at a reasonably affordable price, or not worked in India.",
+  "keywords": [
+   "reasonable requirements",
+   "affordable",
+   "worked"
+  ],
+  "evidence": [
+   {
+    "file": "patents-act-1970.pdf",
+    "quote": "reasonable requirements of the public"
+   }
+  ]
+ },
+ {
+  "id": "L103",
+  "type": "single",
+  "question": "What must patentees periodically state under section 146 of the Patents Act?",
+  "reference": "The extent to which the patented invention has been worked on a commercial scale in India.",
+  "keywords": [
+   "commercial scale"
+  ],
+  "evidence": [
+   {
+    "file": "patents-act-1970.pdf",
+    "quote": "worked on a commercial scale in India"
+   }
+  ]
+ },
+ {
+  "id": "L104",
+  "type": "single",
+  "question": "What is the deadline for requesting examination after the Patents (Amendment) Rules, 2024?",
+  "reference": "Thirty-one months (reduced from forty-eight months).",
+  "keywords": [
+   "thirty-one months|31 months"
+  ],
+  "evidence": [
+   {
+    "file": "patent-rules-2024.pdf",
+    "quote": "‘thirty-one months’ shall be substituted"
+   }
+  ]
+ },
+ {
+  "id": "L105",
+  "type": "single",
+  "question": "What new certificate did the Patents (Amendment) Rules, 2024 introduce?",
+  "reference": "A certificate of inventorship issued to an inventor on request in Form-8A.",
+  "keywords": [
+   "inventorship"
+  ],
+  "evidence": [
+   {
+    "file": "patent-rules-2024.pdf",
+    "quote": "70A. Certificate of inventorship"
+   }
+  ]
+ },
+ {
+  "id": "L106",
+  "type": "single",
+  "question": "Which form claims the grace period under section 31 after the 2024 rules?",
+  "reference": "Form 31, with the prescribed fee.",
+  "keywords": [
+   "form 31|form-31"
+  ],
+  "evidence": [
+   {
+    "file": "patent-rules-2024.pdf",
+    "quote": "An application to avail the period specified under section 31 shall be filed in Form 31"
+   }
+  ]
+ },
+ {
+  "id": "L107",
+  "type": "single",
+  "question": "How often must working statements (Form 27) be filed under the 2024 rules?",
+  "reference": "Once for every period of three financial years, within six months of the end of each period.",
+  "keywords": [
+   "three financial year"
+  ],
+  "evidence": [
+   {
+    "file": "patent-rules-2024.pdf",
+    "quote": "once in respect of every period of three financial year"
+   }
+  ]
+ },
+ {
+  "id": "L108",
+  "type": "single",
+  "question": "By how long can the Controller extend time or condone delay under rule 138 as amended in 2024?",
+  "reference": "Up to six months, on a request in Form 4.",
+  "keywords": [
+   "six months|6 months"
+  ],
+  "evidence": [
+   {
+    "file": "patent-rules-2024.pdf",
+    "quote": "for a period of up to six months, upon a request made in Form 4"
+   }
+  ]
+ },
+ {
+  "id": "L109",
+  "type": "single",
+  "question": "What discount applies for paying patent renewal fees in advance electronically?",
+  "reference": "A ten per cent reduction if paid in advance electronically for at least 4 years.",
+  "keywords": [
+   "ten per cent|10 per cent|10%"
+  ],
+  "evidence": [
+   {
+    "file": "patent-rules-2024.pdf",
+    "quote": "a ten per cent reduction in fee"
+   }
+  ]
+ },
+ {
+  "id": "L110",
+  "type": "single",
+  "question": "How long does an applicant have to file a fresh Form 3 statement when the Controller asks for it?",
+  "reference": "Within two months of the Controller's communication.",
+  "keywords": [
+   "two months|2 months"
+  ],
+  "evidence": [
+   {
+    "file": "patent-rules-2024.pdf",
+    "quote": "within two months from the date of such communication"
+   }
+  ]
+ },
+ {
+  "id": "L111",
+  "type": "single",
+  "question": "Which board advises governments on technical matters under the Drugs and Cosmetics Act?",
+  "reference": "The Drugs Technical Advisory Board.",
+  "keywords": [
+   "drugs technical advisory board"
+  ],
+  "evidence": [
+   {
+    "file": "Drugs and Cosmetics Act, 1940 (as amended).pdf",
+    "quote": "constitute a Board (to be called the Drugs Technical Advisory Board)"
+   }
+  ]
+ },
+ {
+  "id": "L112",
+  "type": "single",
+  "question": "Which board advises on Ayurvedic, Siddha and Unani drugs under the Drugs and Cosmetics Act?",
+  "reference": "The Ayurvedic, Siddha and Unani Drugs Technical Advisory Board.",
+  "keywords": [
+   "ayurvedic, siddha and unani drugs technical advisory board|asu"
+  ],
+  "evidence": [
+   {
+    "file": "Drugs and Cosmetics Act, 1940 (as amended).pdf",
+    "quote": "Ayurvedic, Siddha and Unani Drugs Technical Advisory Board"
+   }
+  ]
+ },
+ {
+  "id": "L113",
+  "type": "single",
+  "question": "Where is the Central Drugs Laboratory whose Director sits on the Drugs Technical Advisory Board?",
+  "reference": "Calcutta (Kolkata); its Director is an ex officio member.",
+  "keywords": [
+   "calcutta|kolkata"
+  ],
+  "evidence": [
+   {
+    "file": "Drugs and Cosmetics Act, 1940 (as amended).pdf",
+    "quote": "Director of the Central Drugs Laboratory, Calcutta"
+   }
+  ]
+ },
+ {
+  "id": "L114",
+  "type": "single",
+  "question": "When is a drug adulterated under the Drugs and Cosmetics Act?",
+  "reference": "For example if it contains any filthy, putrid or decomposed substance.",
+  "keywords": [
+   "filthy|putrid|decomposed"
+  ],
+  "evidence": [
+   {
+    "file": "Drugs and Cosmetics Act, 1940 (as amended).pdf",
+    "quote": "filthy, putrid or decomposed substance"
+   }
+  ]
+ },
+ {
+  "id": "L115",
+  "type": "single",
+  "question": "How does the Drugs and Cosmetics Act define 'cosmetic'?",
+  "reference": "Any article meant to be rubbed, poured, sprinkled or sprayed on the body to cleanse, beautify or alter the appearance.",
+  "keywords": [
+   "rubbed|poured|sprinkled|sprayed"
+  ],
+  "evidence": [
+   {
+    "file": "Drugs and Cosmetics Act, 1940 (as amended).pdf",
+    "quote": "rubbed, poured, sprinkled or sprayed on"
+   }
+  ]
+ },
+ {
+  "id": "L116",
+  "type": "single",
+  "question": "Does the Biological Diversity Act apply to biological resources normally traded as commodities?",
+  "reference": "The Central Government can exempt biological resources normally traded as commodities (section 40).",
+  "keywords": [
+   "commodit"
+  ],
+  "evidence": [
+   {
+    "file": "Biological Diversity Act, 2002 (as amended).pdf",
+    "quote": "normally traded as commodities"
+   }
+  ]
+ },
+ {
+  "id": "L117",
+  "type": "single",
+  "question": "Do 'biological resources' under the Biological Diversity Act include human genetic material?",
+  "reference": "No, human genetic material is excluded.",
+  "keywords": [
+   "human genetic"
+  ],
+  "evidence": [
+   {
+    "file": "Biological Diversity Act, 2002 (as amended).pdf",
+    "quote": "does not include human genetic material"
+   }
+  ]
+ },
+ {
+  "id": "L118",
+  "type": "single",
+  "question": "What can the Central Government do about species near extinction under the Biological Diversity Act?",
+  "reference": "Notify them as threatened species and prohibit or regulate their collection (section 38).",
+  "keywords": [
+   "threatened"
+  ],
+  "evidence": [
+   {
+    "file": "Biological Diversity Act, 2002 (as amended).pdf",
+    "quote": "on the verge of extinction or likely to become extinct"
+   }
+  ]
+ },
+ {
+  "id": "L119",
+  "type": "single",
+  "question": "What forms of benefit sharing does section 21 of the Biological Diversity Act list?",
+  "reference": "Joint ownership of IPRs, transfer of technology, product development locations, research collaboration, venture capital funds, and monetary compensation.",
+  "keywords": [
+   "joint ownership",
+   "technology"
+  ],
+  "evidence": [
+   {
+    "file": "Biological Diversity Act, 2002 (as amended).pdf",
+    "quote": "joint ownership of intellectual property rights"
+   }
+  ]
+ },
+ {
+  "id": "L120",
+  "type": "single",
+  "question": "Is NBA approval needed to apply for intellectual property rights on inventions based on Indian biological resources?",
+  "reference": "Yes, section 6 requires the National Biodiversity Authority's approval.",
+  "keywords": [
+   "national biodiversity authority|nba|approval"
+  ],
+  "evidence": [
+   {
+    "file": "Biological Diversity Act, 2002 (as amended).pdf",
+    "quote": "apply for any intellectual property right"
+   }
+  ]
+ },
+ {
+  "id": "L121",
+  "type": "single",
+  "question": "What notice must a person give before a court takes cognizance of a complaint under the Biological Diversity Act?",
+  "reference": "Not less than thirty days' notice of the alleged offence and intention to complain.",
+  "keywords": [
+   "thirty days|30 days"
+  ],
+  "evidence": [
+   {
+    "file": "Biological Diversity Act, 2002 (as amended).pdf",
+    "quote": "notice of not less than thirty days"
+   }
+  ]
+ },
+ {
+  "id": "L122",
+  "type": "single",
+  "question": "What is the punishment for a drug deemed spurious under section 17B (section 27(c) of the Drugs and Cosmetics Act)?",
+  "reference": "Imprisonment of not less than seven years, extendable to life, plus a fine of at least three lakh rupees or three times the value of the drugs, whichever is more.",
+  "keywords": [
+   "seven years|7 years",
+   "life"
+  ],
+  "evidence": [
+   {
+    "file": "Drugs and Cosmetics Act, 1940 (as amended).pdf",
+    "quote": "not be less than seven years but which may extend to imprisonment for life"
+   }
+  ]
+ },
+ {
+  "id": "L123",
+  "type": "single",
+  "question": "Which committee secures uniformity in administering the Act for ASU drugs?",
+  "reference": "The Ayurvedic, Siddha and Unani Drugs Consultative Committee.",
+  "keywords": [
+   "consultative committee"
+  ],
+  "evidence": [
+   {
+    "file": "Drugs and Cosmetics Act, 1940 (as amended).pdf",
+    "quote": "Ayurvedic, Siddha and Unani Drugs Consultative Committee"
+   }
+  ]
+ },
+ {
+  "id": "L124",
+  "type": "single",
+  "question": "How long after a provisional specification must the complete specification be filed in India?",
+  "reference": "Within twelve months from the filing date of the application.",
+  "keywords": [
+   "twelve months|12 months"
+  ],
+  "evidence": [
+   {
+    "file": "patents-act-1970.pdf",
+    "quote": "within twelve months from the date of filing"
+   }
+  ]
+ },
+ {
+  "id": "L125",
+  "type": "single",
+  "question": "When can a compulsory licence be applied for under section 84 of the Patents Act?",
+  "reference": "At any time after three years from the date of grant of the patent.",
+  "keywords": [
+   "three years|3 years"
+  ],
+  "evidence": [
+   {
+    "file": "patents-act-1970.pdf",
+    "quote": "expiration of three years from the date of the"
+   }
+  ]
+ },
+ {
+  "id": "L126",
+  "type": "single",
+  "question": "What is the time limit for post-grant opposition in India?",
+  "reference": "Before the expiry of one year from the date of publication of grant.",
+  "keywords": [
+   "one year|1 year"
+  ],
+  "evidence": [
+   {
+    "file": "patents-act-1970.pdf",
+    "quote": "one year from the date of publication of grant of a patent"
+   }
+  ]
+ },
+ {
+  "id": "L127",
+  "type": "single",
+  "question": "Can an Indian resident file a patent application abroad first without permission?",
+  "reference": "No, section 39 requires a written permit from the Controller (subject to exceptions).",
+  "keywords": [
+   "permi"
+  ],
+  "evidence": [
+   {
+    "file": "patents-act-1970.pdf",
+    "quote": "No person resident in India shall, except under the authority of a written permit"
+   }
+  ]
+ },
+ {
+  "id": "L128",
+  "type": "single",
+  "question": "How is 'pharmaceutical substance' defined in the Patents Act?",
+  "reference": "Any new entity involving one or more inventive steps.",
+  "keywords": [
+   "new entity"
+  ],
+  "evidence": [
+   {
+    "file": "patents-act-1970.pdf",
+    "quote": "any new entity involving one or more inventive steps"
+   }
+  ]
+ },
+ {
+  "id": "L129",
+  "type": "single",
+  "question": "Which court can hear a patent infringement suit in India?",
+  "reference": "No court inferior to a District Court.",
+  "keywords": [
+   "district court"
+  ],
+  "evidence": [
+   {
+    "file": "patents-act-1970.pdf",
+    "quote": "inferior to a District Court"
+   }
+  ]
+ },
+ {
+  "id": "L130",
+  "type": "single",
+  "question": "Are methods of medical treatment patentable in India?",
+  "reference": "No, section 3(i) excludes medicinal, surgical, curative, prophylactic, diagnostic and therapeutic treatment processes.",
+  "keywords": [
+   "surgical|medicinal|curative"
+  ],
+  "evidence": [
+   {
+    "file": "patents-act-1970.pdf",
+    "quote": "any process for the medicinal, surgical, curative, prophylactic"
+   }
+  ]
+ },
+ {
+  "id": "L131",
+  "type": "single",
+  "question": "Are plants and animals patentable in India?",
+  "reference": "No, section 3(j) excludes plants and animals other than micro-organisms, seeds, varieties and species, and essentially biological processes.",
+  "keywords": [
+   "plants",
+   "animals"
+  ],
+  "evidence": [
+   {
+    "file": "patents-act-1970.pdf",
+    "quote": "plants and animals in whole or any part thereof other than micro-organisms"
+   }
+  ]
+ },
+ {
+  "id": "L132",
+  "type": "single",
+  "question": "What exclusive right does a patent give under section 48 of the Patents Act?",
+  "reference": "To prevent third parties from making, using, offering for sale, selling or importing the patented product or process without consent.",
+  "keywords": [
+   "prevent|exclusive",
+   "making|using|selling"
+  ],
+  "evidence": [
+   {
+    "file": "patents-act-1970.pdf",
+    "quote": "to the exclusion of all other persons"
+   }
+  ]
+ },
+ {
+  "id": "L144",
+  "type": "single",
+  "question": "How often must the National Biodiversity Authority meet under the 2024 Rules?",
+  "reference": "At least once in three months.",
+  "keywords": [
+   "three months|3 months"
+  ],
+  "evidence": [
+   {
+    "file": "Biological Diversity Rules, 2024.pdf",
+    "quote": "shall meet at least once in three months"
+   }
+  ]
+ },
+ {
+  "id": "L145",
+  "type": "single",
+  "question": "What is the term of office of the NBA Chairperson under the 2024 Rules?",
+  "reference": "Three years from the date of appointment, eligible for re-appointment.",
+  "keywords": [
+   "three years|3 years"
+  ],
+  "evidence": [
+   {
+    "file": "Biological Diversity Rules, 2024.pdf",
+    "quote": "shall hold office for a term of three years"
+   }
+  ]
+ },
+ {
+  "id": "L146",
+  "type": "single",
+  "question": "What notice must a benefit claimer give before complaining under section 61(b) of the Biological Diversity Act?",
+  "reference": "A notice of thirty days.",
+  "keywords": [
+   "thirty days|30 days"
+  ],
+  "evidence": [
+   {
+    "file": "Biological Diversity Rules, 2024.pdf",
+    "quote": "thirty days under section 61(b)"
+   }
+  ]
+ },
+ {
+  "id": "L147",
+  "type": "single",
+  "question": "Within how long must a PCT international application enter the Indian national phase?",
+  "reference": "Thirty-one months from the priority date.",
+  "keywords": [
+   "thirty-one|thirty one|31"
+  ],
+  "evidence": [
+   {
+    "file": "patent-rules-2003.pdf",
+    "quote": "thirty one months from the said priority date"
+   }
+  ]
+ },
+ {
+  "id": "L155",
+  "type": "single",
+  "question": "Does the Ayurveda Aahara regulation provide for an expert committee?",
+  "reference": "Yes, regulation 11 provides for the Food Authority to constitute an expert committee.",
+  "keywords": [
+   "expert committee"
+  ],
+  "evidence": [
+   {
+    "file": "FSSAI Ayurveda Aahara Regulations, 2022.pdf",
+    "quote": "Constitution of Expert committee"
+   }
+  ]
+ },
+ {
+  "id": "L156",
+  "type": "single",
+  "question": "Which packaging rules apply to Ayurveda Aahara?",
+  "reference": "The Food Safety and Standards (Packaging) Regulations, 2018.",
+  "keywords": [
+   "packaging"
+  ],
+  "evidence": [
+   {
+    "file": "FSSAI Ayurveda Aahara Regulations, 2022.pdf",
+    "quote": "Food Safety and Standards (Packaging) Regulations, 2018"
+   }
+  ]
+ },
+ {
+  "id": "L157",
+  "type": "single",
+  "question": "For how long must rules under the Drugs and Magic Remedies Act be laid before Parliament?",
+  "reference": "A total period of thirty days.",
+  "keywords": [
+   "thirty days|30 days"
+  ],
+  "evidence": [
+   {
+    "file": "Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954.pdf",
+    "quote": "total period of thirty days"
+   }
+  ]
+ },
+ {
+  "id": "L158",
+  "type": "single",
+  "question": "What territorial extent does the Drugs and Magic Remedies Act, 1954 state?",
+  "reference": "The whole of India except the State of Jammu and Kashmir, including persons domiciled in India who are outside it.",
+  "keywords": [
+   "jammu and kashmir"
+  ],
+  "evidence": [
+   {
+    "file": "Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954.pdf",
+    "quote": "except the State of Jammu and Kashmir"
+   }
+  ]
+ },
+ {
+  "id": "L159",
+  "type": "single",
+  "question": "Are cultivated medicinal plants exempt from prior intimation after the 2023 amendment?",
+  "reference": "Yes, section 7 does not apply to cultivated medicinal plants and their products.",
+  "keywords": [
+   "cultivated medicinal"
+  ],
+  "evidence": [
+   {
+    "file": "BD (Amendment) Act, 2023_e-Gazette_of_India.pdf",
+    "quote": "cultivated medicinal plants and its products"
+   }
+  ]
+ },
+ {
+  "id": "LM005",
+  "type": "multi",
+  "question": "Which list of books defines codified traditional knowledge in the 2023 biodiversity amendment, and which Act contains it?",
+  "reference": "The authoritative books in the First Schedule to the Drugs and Cosmetics Act, 1940.",
+  "keywords": [
+   "first schedule",
+   "drugs and cosmetics"
+  ],
+  "evidence": [
+   {
+    "file": "BD (Amendment) Act, 2023_e-Gazette_of_India.pdf",
+    "quote": "First Schedule to the Drugs and Cosmetics Act, 1940"
+   },
+   {
+    "file": "Drugs and Cosmetics Act, 1940 (as amended).pdf",
+    "quote": "Name of book Ayurveda 1. Arogya Kalpadruma"
+   }
+  ]
+ },
+ {
+  "id": "LM006",
+  "type": "multi",
+  "question": "Which board must be consulted before diseases are added under the Drugs and Magic Remedies Act, and under which Act is it constituted?",
+  "reference": "The Drugs Technical Advisory Board, constituted under the Drugs and Cosmetics Act, 1940.",
+  "keywords": [
+   "drugs technical advisory board",
+   "drugs and cosmetics"
+  ],
+  "evidence": [
+   {
+    "file": "Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954.pdf",
+    "quote": "Drugs Technical Advisory Board"
+   },
+   {
+    "file": "Drugs and Cosmetics Act, 1940 (as amended).pdf",
+    "quote": "constitute a Board (to be called the Drugs Technical Advisory Board)"
+   }
+  ]
+ },
+ {
+  "id": "LM009",
+  "type": "multi",
+  "question": "How did the 2024 rules change the time limit to request examination of a patent application?",
+  "reference": "From forty-eight months to thirty-one months.",
+  "keywords": [
+   "forty-eight|48",
+   "thirty-one|31"
+  ],
+  "evidence": [
+   {
+    "file": "patent-rules-2024.pdf",
+    "quote": "‘thirty-one months’ shall be substituted"
+   },
+   {
+    "file": "patent-rules-2024.pdf",
+    "quote": "forty-eight months"
+   }
+  ]
+ },
+ {
+  "id": "LM010",
+  "type": "multi",
+  "question": "Can Ayurvedic products be marketed as curing diseases, as food or as drugs?",
+  "reference": "As food (Ayurveda Aahara) no disease-cure claims are allowed; as drugs, misleading claims and claims for scheduled diseases are prohibited by the DMR Act.",
+  "keywords": [
+   "cur|treat",
+   "mislead|false"
+  ],
+  "evidence": [
+   {
+    "file": "FSSAI Ayurveda Aahara Regulations, 2022.pdf",
+    "quote": "has the property of preventing, treating or curing a human disease"
+   },
+   {
+    "file": "Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954.pdf",
+    "quote": "gives a false impression regarding the true character of the drug"
+   }
+  ]
+ },
+ {
+  "id": "LC001",
+  "type": "conversational",
+  "question": "can i advertise a herbal cure for diabetes in india?",
+  "reference": "No, advertising drugs for diseases in the DMR Act Schedule, such as diabetes, is prohibited.",
+  "keywords": [
+   "prohibit|not allowed|cannot|no"
+  ],
+  "evidence": [
+   {
+    "file": "Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954.pdf",
+    "quote": "the procurement of miscarriage in women or prevention of conception"
+   }
+  ]
+ },
+ {
+  "id": "LC002",
+  "type": "conversational",
+  "question": "how long does a patent last in india",
+  "reference": "Twenty years from the filing date.",
+  "keywords": [
+   "twenty|20"
+  ],
+  "evidence": [
+   {
+    "file": "patents-act-1970.pdf",
+    "quote": "twenty years from the date of filing of the application"
+   }
+  ]
+ },
+ {
+  "id": "LC003",
+  "type": "conversational",
+  "question": "is software patentable in india??",
+  "reference": "Computer programmes per se are not patentable under section 3(k).",
+  "keywords": [
+   "per se|not patentable"
+  ],
+  "evidence": [
+   {
+    "file": "patents-act-1970.pdf",
+    "quote": "a mathematical or business method or a computer programme per se or algorithms"
+   }
+  ]
+ },
+ {
+  "id": "LC004",
+  "type": "conversational",
+  "question": "can i sell ayurveda food for babies",
+  "reference": "No, Ayurveda Aahara cannot be sold for infants up to 24 months.",
+  "keywords": [
+   "24|twenty-four"
+  ],
+  "evidence": [
+   {
+    "file": "FSSAI Ayurveda Aahara Regulations, 2022.pdf",
+    "quote": "infants up to the age of twenty-four months"
+   }
+  ]
+ },
+ {
+  "id": "LC005",
+  "type": "conversational",
+  "question": "evergreening drug patents - does india allow it",
+  "reference": "Section 3(d) blocks patents on new forms of known substances without enhanced efficacy.",
+  "keywords": [
+   "efficacy"
+  ],
+  "evidence": [
+   {
+    "file": "patents-act-1970.pdf",
+    "quote": "the enhancement of the known efficacy"
+   }
+  ]
+ },
+ {
+  "id": "LC008",
+  "type": "conversational",
+  "question": "how many months do i have now to ask for patent exam in india",
+  "reference": "Thirty-one months.",
+  "keywords": [
+   "31|thirty-one"
+  ],
+  "evidence": [
+   {
+    "file": "patent-rules-2024.pdf",
+    "quote": "‘thirty-one months’ shall be substituted"
+   }
+  ]
+ },
+ {
+  "id": "LC010",
+  "type": "conversational",
+  "question": "can the govt override drug patents in a pandemic",
+  "reference": "Yes, compulsory licences can be issued in a national emergency or extreme urgency (section 92).",
+  "keywords": [
+   "national emergency|extreme urgency"
+  ],
+  "evidence": [
+   {
+    "file": "patents-act-1970.pdf",
+    "quote": "national emergency"
+   }
+  ]
+ },
+ {
+  "id": "LC011",
+  "type": "conversational",
+  "question": "is it legal to sell a talisman claiming it cures disease",
+  "reference": "No, advertising magic remedies for those purposes is prohibited by section 5 of the DMR Act.",
+  "keywords": [
+   "talisman|magic remed"
+  ],
+  "evidence": [
+   {
+    "file": "Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954.pdf",
+    "quote": "includes a talisman, mantra, kavacha"
+   }
+  ]
+ },
+ {
+  "id": "LC012",
+  "type": "conversational",
+  "question": "do ayurveda doctors need biodiversity board permission now",
+  "reference": "Vaids, hakims and registered AYUSH practitioners are exempt from prior intimation after the 2023 amendment.",
+  "keywords": [
+   "vaid|hakim|ayush"
+  ],
+  "evidence": [
+   {
+    "file": "BD (Amendment) Act, 2023_e-Gazette_of_India.pdf",
+    "quote": "vaids, hakims and registered AYUSH practitioners"
+   }
+  ]
+ },
+ {
+  "id": "LC015",
+  "type": "conversational",
+  "question": "what makes a medicine 'adulterated' legally",
+  "reference": "For example, containing filthy, putrid or decomposed substance, or being prepared in insanitary conditions.",
+  "keywords": [
+   "filthy|putrid|decomposed|insanitary"
+  ],
+  "evidence": [
+   {
+    "file": "Drugs and Cosmetics Act, 1940 (as amended).pdf",
+    "quote": "filthy, putrid or decomposed substance"
+   }
+  ]
+ },
+ {
+  "id": "LU001",
+  "type": "unanswerable",
+  "question": "What is the patent filing fee at the United States Patent and Trademark Office?",
+  "reference": "Not stated in the documents; the system should abstain.",
+  "keywords": [],
+  "evidence": []
+ },
+ {
+  "id": "LU002",
+  "type": "unanswerable",
+  "question": "How many patents did the Indian Patent Office grant in 2023?",
+  "reference": "Not stated in the documents; the system should abstain.",
+  "keywords": [],
+  "evidence": []
+ },
+ {
+  "id": "LU004",
+  "type": "unanswerable",
+  "question": "Who is the current chairperson of the National Biodiversity Authority?",
+  "reference": "Not stated in the documents; the system should abstain.",
+  "keywords": [],
+  "evidence": []
+ },
+ {
+  "id": "LU005",
+  "type": "unanswerable",
+  "question": "What is the GST rate on Ayurvedic medicines in India?",
+  "reference": "Not stated in the documents; the system should abstain.",
+  "keywords": [],
+  "evidence": []
+ },
+ {
+  "id": "LU007",
+  "type": "unanswerable",
+  "question": "What is the term of a utility model in China?",
+  "reference": "Not stated in the documents; the system should abstain.",
+  "keywords": [],
+  "evidence": []
+ },
+ {
+  "id": "LU008",
+  "type": "unanswerable",
+  "question": "What did the Supreme Court decide in Novartis v. Union of India?",
+  "reference": "Not stated in the documents; the system should abstain.",
+  "keywords": [],
+  "evidence": []
+ },
+ {
+  "id": "LU009",
+  "type": "unanswerable",
+  "question": "What is the court fee for filing a patent infringement suit in Delhi?",
+  "reference": "Not stated in the documents; the system should abstain.",
+  "keywords": [],
+  "evidence": []
+ },
+ {
+  "id": "LU010",
+  "type": "unanswerable",
+  "question": "How much ABS benefit-sharing money did India collect in 2022?",
+  "reference": "Not stated in the documents; the system should abstain.",
+  "keywords": [],
+  "evidence": []
+ },
+ {
+  "id": "LU012",
+  "type": "unanswerable",
+  "question": "How many member states does the WTO have?",
+  "reference": "Not stated in the documents; the system should abstain.",
+  "keywords": [],
+  "evidence": []
+ },
+ {
+  "id": "LU013",
+  "type": "unanswerable",
+  "question": "Which company holds the most patents in India?",
+  "reference": "Not stated in the documents; the system should abstain.",
+  "keywords": [],
+  "evidence": []
+ },
+ {
+  "id": "LU014",
+  "type": "unanswerable",
+  "question": "What is the shelf life of Ayurveda Aahara products after opening?",
+  "reference": "Not stated in the documents; the system should abstain.",
+  "keywords": [],
+  "evidence": []
+ },
+ {
+  "id": "LU015",
+  "type": "unanswerable",
+  "question": "What is the maximum fine for misleading food advertisements under the Consumer Protection Act, 2019?",
+  "reference": "Not stated in the documents; the system should abstain.",
+  "keywords": [],
+  "evidence": []
+ }
+]
